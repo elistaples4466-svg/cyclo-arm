@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyclo-arm"
+version = "0.2.0"
+description = "Cycloidal disc generator with mesh verification, 6-DOF arm kinematics, camera move planning and joint sizing"
+authors = [{ name = "Ethan Staples" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "ezdxf>=1.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "matplotlib>=3.7"]
+cad = ["cadquery>=2.4"]
+
+[tool.setuptools]
+packages = ["cyclo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
